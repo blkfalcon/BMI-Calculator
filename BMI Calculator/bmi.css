@@ -1,0 +1,27 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    background-color: rgb(124, 153, 129);
+}
+
+h1{
+    text-align: center;
+    padding-top: 20vh ;
+
+    /* border-color: dimgray; */
+}
+/* .heading{
+    border: 5px;
+    border-style: dashed;
+} */
+div{
+    text-align: center;
+    padding: 50px;
+
+}
+button {
+    padding: 10px 10px;
+    background-color: rgb(33, 33, 50);
+    text-decoration: white;
+}
